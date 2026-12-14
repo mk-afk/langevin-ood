@@ -1,0 +1,17 @@
+# Large or regenerable training artifacts (GitHub rejects files over 100 MB; train_sac.py recreates them)
+replay.npz
+opt_state.pkl
+sac_final.pkl
+checkpoints/
+runs_long/train/
+runs_long/locks*
+runs/locks_more/
+logs/
+MUJOCO_LOG.TXT
+
+# Python and OS clutter
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store

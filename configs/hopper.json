@@ -1,0 +1,41 @@
+{
+ "planner": {
+  "H": 4,
+  "K": 6,
+  "N": 4,
+  "eta": 0.1,
+  "beta": 0.5,
+  "tau_scale": 10.0
+ },
+ "penalty": 3.0,
+ "adapt": 10.0,
+ "sweeps": {
+  "mass": [
+   0.5,
+   0.7,
+   0.8,
+   0.9,
+   1.1,
+   1.2,
+   1.5,
+   2.0
+  ],
+  "gear": [
+   0.5,
+   0.7,
+   0.8,
+   0.9,
+   1.1,
+   1.2,
+   1.5,
+   2.0
+  ]
+ },
+ "probes": [
+  {}
+ ],
+ "shift_conditions": [],
+ "tuning": {
+  "note": "planner settings copied unchanged from configs/halfcheetah.json; nothing was tuned on Hopper"
+ }
+}

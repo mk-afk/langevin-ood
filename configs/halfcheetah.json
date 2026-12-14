@@ -1,0 +1,110 @@
+{
+ "planner": {
+  "H": 4,
+  "K": 6,
+  "N": 4,
+  "eta": 0.1,
+  "beta": 0.5,
+  "tau_scale": 10.0
+ },
+ "penalty": 3.0,
+ "adapt": 10.0,
+ "sweeps": {
+  "mass": [
+   0.3,
+   0.5,
+   0.7,
+   0.9,
+   1.1,
+   1.5,
+   2.0,
+   3.0
+  ],
+  "gear": [
+   0.4,
+   0.5,
+   0.7,
+   0.9,
+   1.1,
+   1.5,
+   1.75,
+   2.0
+  ]
+ },
+ "probes": [
+  {},
+  {
+   "mass": 2.0
+  },
+  {
+   "gear": 1.5
+  }
+ ],
+ "noise_conditions": [
+  {},
+  {
+   "mass": 0.5
+  },
+  {
+   "mass": 2.0
+  },
+  {
+   "mass": 3.0
+  },
+  {
+   "gear": 0.5
+  },
+  {
+   "gear": 1.5
+  },
+  {
+   "gear": 2.0
+  }
+ ],
+ "shift_conditions": [
+  {
+   "friction": 0.1
+  },
+  {
+   "friction": 3.0
+  },
+  {
+   "slope": -10
+  },
+  {
+   "slope": 10
+  },
+  {
+   "slope": 15
+  },
+  {
+   "damping": 0.5
+  },
+  {
+   "damping": 2.0
+  },
+  {
+   "integrator": "RK4"
+  },
+  {
+   "integrator": "implicitfast"
+  },
+  {
+   "dt_mult": 0.2
+  },
+  {
+   "dt_mult": 2.5
+  }
+ ],
+ "tuning": {
+  "agent_seed": 0,
+  "eval_seeds": [
+   1234,
+   2222,
+   3333
+  ],
+  "note": "chosen on in-distribution episodes of agent 0 only; test episodes use eval seed 2026"
+ },
+ "cem_std": 1.0,
+ "cem_note": "cross-entropy baseline: N=16 samples x K=4 iterations (about the Langevin planner's compute); initial std chosen from {0.25, 0.5, 1} on agent 0, in range, tuning seed 3333"
+}

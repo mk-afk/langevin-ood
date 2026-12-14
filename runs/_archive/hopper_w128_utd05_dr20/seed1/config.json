@@ -1,0 +1,21 @@
+{
+ "env": "hopper",
+ "seed": 1,
+ "total_steps": 1000000,
+ "num_envs": 16,
+ "utd": 0.5,
+ "batch": 256,
+ "width": 128,
+ "start_steps": 10000,
+ "dr_mass": [
+  0.8,
+  1.2
+ ],
+ "dr_gear": [
+  0.8,
+  1.2
+ ],
+ "gamma": 0.99,
+ "tau": 0.005,
+ "lr": 0.0003
+}

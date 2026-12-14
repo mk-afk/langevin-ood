@@ -1,0 +1,6 @@
+[hopper s1] step   25,000    1.1min train   258.3 | eval nominal   265.8 corners mean   264.0 min   253.4 | alpha 0.135 qloss 89.36
+[hopper s1] step   50,000    3.2min train   277.9 | eval nominal   185.1 corners mean   202.1 min   162.5 | alpha 0.090 qloss 25.08
+[hopper s1] step   75,000    4.5min train   310.0 | eval nominal   311.1 corners mean   406.3 min   305.2 | alpha 0.077 qloss 8.68
+[hopper s1] step  100,000    5.9min train   291.2 | eval nominal   332.1 corners mean   336.0 min   325.2 | alpha 0.044 qloss 8.14
+[hopper s1] step  125,000    7.2min train   312.6 | eval nominal   317.5 corners mean   317.2 min   315.7 | alpha 0.040 qloss 14.30
+[hopper s1] step  150,000    8.5min train   320.8 | eval nominal   324.1 corners mean   322.7 min   320.9 | alpha 0.028 qloss 1.88

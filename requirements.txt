@@ -1,0 +1,10 @@
+# versions the reported results were produced with (Python 3.13)
+jax==0.12.1
+jaxlib==0.12.1
+optax==0.2.9
+mujoco==4.0.1
+mujoco-mjx==4.0.1
+gymnasium==1.4.0     # only for scripts/check_env_parity.py
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2

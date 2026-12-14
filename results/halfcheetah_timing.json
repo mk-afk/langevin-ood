@@ -1,0 +1,240 @@
+{
+ "env": "halfcheetah",
+ "batch": 64,
+ "control_dt_ms": 50.0,
+ "rows": [
+  {
+   "label": "SAC",
+   "method": {
+    "name": "sac"
+   },
+   "ms_per_decision": 0.11379773229123202,
+   "ms_per_batch": 7.2830548666388495
+  },
+  {
+   "label": "default (ensemble + penalty)",
+   "method": {
+    "name": "langevin",
+    "model": "ens",
+    "lam": 3.0,
+    "H": 4,
+    "K": 6,
+    "N": 4,
+    "eta": 0.1,
+    "beta": 0.5,
+    "tau_scale": 10.0
+   },
+   "ms_per_decision": 2.1955185197915243,
+   "ms_per_batch": 140.51318526665756
+  },
+  {
+   "label": "deterministic model",
+   "method": {
+    "name": "langevin",
+    "model": "det",
+    "lam": 0.0,
+    "H": 4,
+    "K": 6,
+    "N": 4,
+    "eta": 0.1,
+    "beta": 0.5,
+    "tau_scale": 10.0
+   },
+   "ms_per_decision": 0.728912582292196,
+   "ms_per_batch": 46.650405266700545
+  },
+  {
+   "label": "ensemble + online adaptation",
+   "method": {
+    "name": "langevin",
+    "model": "ens",
+    "lam": 0.0,
+    "H": 4,
+    "K": 6,
+    "N": 4,
+    "eta": 0.1,
+    "beta": 0.5,
+    "tau_scale": 10.0,
+    "adapt": 10.0
+   },
+   "ms_per_decision": 1.8811935281253984,
+   "ms_per_batch": 120.3963858000255
+  },
+  {
+   "label": "K=0",
+   "method": {
+    "name": "langevin",
+    "model": "ens",
+    "lam": 3.0,
+    "H": 4,
+    "K": 0,
+    "N": 4,
+    "eta": 0.1,
+    "beta": 0.5,
+    "tau_scale": 10.0
+   },
+   "ms_per_decision": 0.11879576770941942,
+   "ms_per_batch": 7.602929133402843
+  },
+  {
+   "label": "K=1",
+   "method": {
+    "name": "langevin",
+    "model": "ens",
+    "lam": 3.0,
+    "H": 4,
+    "K": 1,
+    "N": 4,
+    "eta": 0.1,
+    "beta": 0.5,
+    "tau_scale": 10.0
+   },
+   "ms_per_decision": 0.42839899166817,
+   "ms_per_batch": 27.41753546676288
+  },
+  {
+   "label": "K=2",
+   "method": {
+    "name": "langevin",
+    "model": "ens",
+    "lam": 3.0,
+    "H": 4,
+    "K": 2,
+    "N": 4,
+    "eta": 0.1,
+    "beta": 0.5,
+    "tau_scale": 10.0
+   },
+   "ms_per_decision": 0.7067367781246503,
+   "ms_per_batch": 45.23115379997762
+  },
+  {
+   "label": "K=4",
+   "method": {
+    "name": "langevin",
+    "model": "ens",
+    "lam": 3.0,
+    "H": 4,
+    "K": 4,
+    "N": 4,
+    "eta": 0.1,
+    "beta": 0.5,
+    "tau_scale": 10.0
+   },
+   "ms_per_decision": 1.4934979791670837,
+   "ms_per_batch": 95.58387066669336
+  },
+  {
+   "label": "K=12",
+   "method": {
+    "name": "langevin",
+    "model": "ens",
+    "lam": 3.0,
+    "H": 4,
+    "K": 12,
+    "N": 4,
+    "eta": 0.1,
+    "beta": 0.5,
+    "tau_scale": 10.0
+   },
+   "ms_per_decision": 3.280367315625199,
+   "ms_per_batch": 209.94350820001273
+  },
+  {
+   "label": "K=24",
+   "method": {
+    "name": "langevin",
+    "model": "ens",
+    "lam": 3.0,
+    "H": 4,
+    "K": 24,
+    "N": 4,
+    "eta": 0.1,
+    "beta": 0.5,
+    "tau_scale": 10.0
+   },
+   "ms_per_decision": 7.164516318749747,
+   "ms_per_batch": 458.52904439998383
+  },
+  {
+   "label": "N=1",
+   "method": {
+    "name": "langevin",
+    "model": "ens",
+    "lam": 3.0,
+    "H": 4,
+    "K": 6,
+    "N": 1,
+    "eta": 0.1,
+    "beta": 0.5,
+    "tau_scale": 10.0
+   },
+   "ms_per_decision": 0.4596071447925473,
+   "ms_per_batch": 29.414857266723025
+  },
+  {
+   "label": "N=2",
+   "method": {
+    "name": "langevin",
+    "model": "ens",
+    "lam": 3.0,
+    "H": 4,
+    "K": 6,
+    "N": 2,
+    "eta": 0.1,
+    "beta": 0.5,
+    "tau_scale": 10.0
+   },
+   "ms_per_decision": 0.8420755718740717,
+   "ms_per_batch": 53.89283659994059
+  },
+  {
+   "label": "N=8",
+   "method": {
+    "name": "langevin",
+    "model": "ens",
+    "lam": 3.0,
+    "H": 4,
+    "K": 6,
+    "N": 8,
+    "eta": 0.1,
+    "beta": 0.5,
+    "tau_scale": 10.0
+   },
+   "ms_per_decision": 4.1027190614575675,
+   "ms_per_batch": 262.5740199332843
+  },
+  {
+   "label": "H=2",
+   "method": {
+    "name": "langevin",
+    "model": "ens",
+    "lam": 3.0,
+    "H": 2,
+    "K": 6,
+    "N": 4,
+    "eta": 0.1,
+    "beta": 0.5,
+    "tau_scale": 10.0
+   },
+   "ms_per_decision": 1.0827078614587056,
+   "ms_per_batch": 69.29330313335716
+  },
+  {
+   "label": "H=8",
+   "method": {
+    "name": "langevin",
+    "model": "ens",
+    "lam": 3.0,
+    "H": 8,
+    "K": 6,
+    "N": 4,
+    "eta": 0.1,
+    "beta": 0.5,
+    "tau_scale": 10.0
+   },
+   "ms_per_decision": 3.8285624239582225,
+   "ms_per_batch": 245.02799513332624
+  }
+ ]
+}

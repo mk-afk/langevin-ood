@@ -1,0 +1,42 @@
+
+in range (0.9-1.1): 5 conditions, SAC mean return 7,300
+   Langevin-Det               +86  [   -21,   +156]   ( +1.2% of SAC)   per agent: [85, 126, 46]
+   Langevin-Ens               +84  [   -69,   +155]   ( +1.2% of SAC)   per agent: [135, 108, 9]
+   Langevin-Ens+Pen          +168  [  +127,   +223]   ( +2.3% of SAC)   per agent: [136, 137, 230]
+   Langevin-Ens+Adapt        +126  [   -37,   +208]   ( +1.7% of SAC)   per agent: [22, 148, 207]
+   SAC via planner (K=0)       +7  [   -16,    +33]   ( +0.1% of SAC)   per agent: [5, -3, 20]
+
+out of range, all: 12 conditions, SAC mean return 2,836
+   Langevin-Det              +138  [  -118,   +475]   ( +4.9% of SAC)   per agent: [490, -21, -55]
+   Langevin-Ens              +124  [  -108,   +421]   ( +4.4% of SAC)   per agent: [417, -35, -9]
+   Langevin-Ens+Pen           +83  [  -132,   +350]   ( +2.9% of SAC)   per agent: [334, -7, -80]
+   Langevin-Ens+Adapt        +185  [   +55,   +330]   ( +6.5% of SAC)   per agent: [235, 154, 165]
+   SAC via planner (K=0)      +57  [   -90,   +226]   ( +2.0% of SAC)   per agent: [131, -5, 44]
+
+out of range, mass: 6 conditions, SAC mean return 3,613
+   Langevin-Det               -13  [  -243,   +282]   ( -0.4% of SAC)   per agent: [189, -30, -198]
+   Langevin-Ens               +77  [  -223,   +356]   ( +2.1% of SAC)   per agent: [250, 22, -40]
+   Langevin-Ens+Pen           -54  [  -385,   +287]   ( -1.5% of SAC)   per agent: [206, -120, -247]
+   Langevin-Ens+Adapt         +65  [  -279,   +375]   ( +1.8% of SAC)   per agent: [106, 213, -124]
+   SAC via planner (K=0)      -61  [  -410,   +251]   ( -1.7% of SAC)   per agent: [-20, 42, -204]
+
+out of range, gear: 6 conditions, SAC mean return 2,058
+   Langevin-Det              +289  [   -82,   +804]   (+14.0% of SAC)   per agent: [790, -12, 89]
+   Langevin-Ens              +172  [  -177,   +649]   ( +8.3% of SAC)   per agent: [584, -92, 22]
+   Langevin-Ens+Pen          +219  [   -37,   +599]   (+10.6% of SAC)   per agent: [463, 106, 88]
+   Langevin-Ens+Adapt        +305  [   +82,   +544]   (+14.8% of SAC)   per agent: [364, 95, 455]
+   SAC via planner (K=0)     +174  [   -64,   +461]   ( +8.5% of SAC)   per agent: [282, -53, 292]
+
+out of range, under-powered (mass up or gear down): 6 conditions, SAC mean return 2,712
+   Langevin-Det               +25  [   -35,    +96]   ( +0.9% of SAC)   per agent: [6, 97, -26]
+   Langevin-Ens               +48  [   -11,   +105]   ( +1.8% of SAC)   per agent: [3, 106, 35]
+   Langevin-Ens+Pen           +37  [   -13,    +96]   ( +1.4% of SAC)   per agent: [-3, 93, 21]
+   Langevin-Ens+Adapt        +173  [  +127,   +232]   ( +6.4% of SAC)   per agent: [140, 230, 149]
+   SAC via planner (K=0)      +26  [    -1,    +55]   ( +1.0% of SAC)   per agent: [17, 40, 21]
+
+out of range, over-powered (mass down or gear up): 6 conditions, SAC mean return 2,960
+   Langevin-Det              +250  [  -267,   +933]   ( +8.5% of SAC)   per agent: [974, -139, -84]
+   Langevin-Ens              +201  [  -287,   +831]   ( +6.8% of SAC)   per agent: [832, -177, -52]
+   Langevin-Ens+Pen          +128  [  -306,   +695]   ( +4.3% of SAC)   per agent: [672, -107, -180]
+   Langevin-Ens+Adapt        +196  [   -64,   +503]   ( +6.6% of SAC)   per agent: [329, 77, 182]
+   SAC via planner (K=0)      +87  [  -203,   +436]   ( +2.9% of SAC)   per agent: [245, -50, 67]
