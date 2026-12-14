@@ -30,10 +30,6 @@ Everything ran on two CPU cores (no GPU). Results, summary tables and figures ar
 `figures/`; the trained agents and models are in `runs/` (replay buffers and intermediate checkpoints
 are left out to keep the repository small; `train_sac.py` regenerates them).
 
-**AI assistance.** This project was developed with Claude (Anthropic; Claude Fable 5.2 and Claude
-Opus 5.5), used to write and debug the code, run the experiments and analysis, make the figures and
-draft the report. See the report's "Use of AI Tools" section.
-
 **License.** MIT (see `LICENSE`); the MuJoCo model files in `assets/` come from Gymnasium (MIT).
 
 ## Layout
